@@ -1,26 +1,102 @@
 @import "tailwindcss";
 
-:root {
+/* :root {
   --background: #ffffff;
   --foreground: #171717;
-}
+} */
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-lexend), var(--font-montserrat), sans-serif;
+  --font-mono: var(--font-atkinson), monospace;
+  --font-display: var(--font-vt323);
+  --font-ubuntu: var(--font-ubuntu);
+
+  /* Custom Color Palettes */
+  /* Lime */
+  --color-lime-50: #e5ffe5;
+  --color-lime-100: #ccffcc;
+  --color-lime-200: #99ff99;
+  --color-lime-300: #66ff66;
+  --color-lime-400: #33ff33;
+  --color-lime-500: #00ff00;
+  --color-lime-600: #00cc00;
+  --color-lime-700: #009900;
+  --color-lime-800: #006600;
+  --color-lime-900: #003300;
+  --color-lime-950: #002400;
+
+  /* Dodger Blue */
+  --color-dodger-blue-50: #e6f3fe;
+  --color-dodger-blue-100: #cde6fe;
+  --color-dodger-blue-200: #9bcefd;
+  --color-dodger-blue-300: #69b5fc;
+  --color-dodger-blue-400: #379cfb;
+  --color-dodger-blue-500: #0584fa;
+  --color-dodger-blue-600: #0469c8;
+  --color-dodger-blue-700: #034f96;
+  --color-dodger-blue-800: #023564;
+  --color-dodger-blue-900: #011a32;
+  --color-dodger-blue-950: #011223;
+
+  /* Blaze Orange */
+  --color-blaze-orange-50: #ffefe6;
+  --color-blaze-orange-100: #fedfcd;
+  --color-blaze-orange-200: #febf9a;
+  --color-blaze-orange-300: #fd9f68;
+  --color-blaze-orange-400: #fd7e35;
+  --color-blaze-orange-500: #fc5e03;
+  --color-blaze-orange-600: #ca4b02;
+  --color-blaze-orange-700: #973902;
+  --color-blaze-orange-800: #652601;
+  --color-blaze-orange-900: #321301;
+  --color-blaze-orange-950: #230d00;
+
+  /* Golden Glow */
+  --color-golden-glow-50: #fdf9e8;
+  --color-golden-glow-100: #faf3d1;
+  --color-golden-glow-200: #f6e8a2;
+  --color-golden-glow-300: #f1dc74;
+  --color-golden-glow-400: #edd145;
+  --color-golden-glow-500: #e8c517;
+  --color-golden-glow-600: #ba9e12;
+  --color-golden-glow-700: #8b760e;
+  --color-golden-glow-800: #5d4f09;
+  --color-golden-glow-900: #2e2705;
+  --color-golden-glow-950: #201c03;
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-lexend), sans-serif;
+}
+
+/* Utility classes for specific font usage */
+.font-lexend {
+  font-family: var(--font-lexend);
+}
+
+.font-montserrat {
+  font-family: var(--font-montserrat);
+}
+
+.font-ubuntu {
+  font-family: var(--font-ubuntu);
+}
+
+.font-vt323 {
+  font-family: var(--font-vt323);
+}
+
+.font-atkinson {
+  font-family: var(--font-atkinson);
 }
